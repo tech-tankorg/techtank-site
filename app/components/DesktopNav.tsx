@@ -30,14 +30,14 @@ export function DesktopNav() {
             item.type === "item" ? (
               <NavigationMenu.Item key={item.name}>
                 <NavigationMenu.Link asChild>
-                  <Link href={item.href} className="text-lg font-light">
+                  <Link href={item.href} className="text-lg">
                     {item.name}
                   </Link>
                 </NavigationMenu.Link>
               </NavigationMenu.Item>
             ) : (
               <NavigationMenu.Item key={item.name} className="relative">
-                <NavigationMenu.Trigger className="text-lg font-light">
+                <NavigationMenu.Trigger className="text-lg">
                   {item.name}
                 </NavigationMenu.Trigger>
                 <NavigationMenu.Content className="absolute top-full left-0 w-40 data-[state=open]:animate-fade-in bg-white shadow-lg p-4">
@@ -48,7 +48,7 @@ export function DesktopNav() {
                           <NavigationMenu.Link asChild>
                             <Link
                               href={subItem.href}
-                              className="text-lg font-light"
+                              className="text-lg"
                             >
                               {subItem.name}
                             </Link>

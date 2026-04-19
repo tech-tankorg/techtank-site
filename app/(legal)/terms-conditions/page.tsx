@@ -12,7 +12,7 @@ export default function TermsConditionsPage() {
     "pb-12"
   )}
       >
-      <h2 className="text-center text-5xl p-3 m-3 uppercase font-light">Terms & Conditions</h2>
+      <h2 className="text-center text-5xl p-3 m-3 uppercase">Terms & Conditions</h2>
       
       <div className="my-6">
       <p> 
@@ -28,7 +28,7 @@ export default function TermsConditionsPage() {
       </div>
 
     <div className="my-6">
-      <h4 className="text-3xl uppercase font-light pb-2">Media Waiver</h4>
+      <h4 className="text-3xl uppercase pb-2">Media Waiver</h4>
       <ol className="my-2 ml-10 list-decimal space-y-3">
         <li>
           By participating with TechTank and/or attending TechTank’s events the
@@ -52,7 +52,7 @@ export default function TermsConditionsPage() {
     </div>
 
     <div className="my-6">
-      <h4 className="text-3xl uppercase font-light pb-2">General</h4>
+      <h4 className="text-3xl uppercase pb-2">General</h4>
       <ol className="my-2 ml-10 list-decimal space-y-3">
         <li>
           All community members, participants, guests or attendees agree to be
@@ -68,7 +68,7 @@ export default function TermsConditionsPage() {
     </div> 
 
     <div className="my-6">
-      <h4 className="text-3xl uppercase font-light pb-2">Donations</h4>
+      <h4 className="text-3xl uppercase pb-2">Donations</h4>
 
       <p className="mb-4"> Donations help TechTank cover general operating costs and costs
           related to hosting and running events. All donations made toward

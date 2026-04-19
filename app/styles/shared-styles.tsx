@@ -7,7 +7,6 @@ export const SharedStyles = {
     "text-center",
     "py-3 px-5",
     "rounded-3xl",
-    "font-light",
     "tracking-wide",
     "border border-white",
     "hover:not-disabled:bg-dark-turquoise",
@@ -20,7 +19,7 @@ export const SharedStyles = {
   sectionHeader: "text-4xl xs:text-6xl mb-12 break-words",
   subHeader: "text-2xl/loose",
   logisticsItem: "mb-8",
-  itemHeader: "text-xl/loose font-light",
-  paragraph: "text-base/loose font-light text-justify",
+  itemHeader: "text-xl/loose",
+  paragraph: "text-base/loose text-justify",
   buttonAlt: "block size-max bg-black text-white px-12 py-6 rounded-full font-bold",
 };

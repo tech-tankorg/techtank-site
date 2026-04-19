@@ -47,7 +47,7 @@ export default function TwoColumnCard({
   return (
     
     <section
-      className={`flex flex-col ${md_flex} md:gap-[10%] items-center justify-center min-h-screen font-light ${bgClass} ${className} ${poppins.className}`}
+      className={`flex flex-col ${md_flex} md:gap-[10%] items-center justify-center min-h-screen ${bgClass} ${className} ${poppins.className}`}
     >
       {imageBlock}
 

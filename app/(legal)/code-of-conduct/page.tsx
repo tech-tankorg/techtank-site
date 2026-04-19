@@ -8,17 +8,17 @@ export default function CoC() {
       <section
         className={twMerge(Styles.wrapper, Styles.codeOfConduct, "pb-6")}
       >
-        <h2 className="text-center text-5xl p-3 m-3 uppercase font-light">
+        <h2 className="text-center text-5xl p-3 m-3 uppercase">
           Code of Conduct
         </h2>
         {/* SCOPE */}
         <div className="my-6">
-          <h4 className="text-3xl uppercase font-light pb-2">Scope</h4>
+          <h4 className="text-3xl uppercase pb-2">Scope</h4>
           <p>{CoC_Contents.SCOPE_TEXT}</p>
         </div>
         {/* ENFORCEMENT */}
         <div className="my-6">
-          <h4 className="text-3xl uppercase font-light pb-2">Enforcement</h4>
+          <h4 className="text-3xl uppercase pb-2">Enforcement</h4>
           <p className="pb-2">{CoC_Contents.ENFORCEMENT_TEXT}</p>
           <ul>
             {CoC_Contents.ENFORCEMENT_LIST.map((list) => (
@@ -33,7 +33,7 @@ export default function CoC() {
         </div>
         {/* UNACCEPTABLE BEHAVIOR */}
         <div className="my-6">
-          <h4 className="text-3xl uppercase font-light pb-2">
+          <h4 className="text-3xl uppercase pb-2">
             Unacceptable Behavior
           </h4>
           <ul>
@@ -59,7 +59,7 @@ export default function CoC() {
         {/* TODO: make the 2 examples into a 2 column table */}
         {/* EXAMPLES OF UNACCEPTABLES */}
         <div className="my-6">
-          <h4 className="text-3xl uppercase font-light pb-2">
+          <h4 className="text-3xl uppercase pb-2">
             Examples of Unaccepted Behaviors:
           </h4>
           <ul>
@@ -72,7 +72,7 @@ export default function CoC() {
         </div>
         {/* ACCEPTABLE BEHAVIOR */}
         <div className="my-6">
-          <h4 className="text-3xl uppercase font-light pb-2">
+          <h4 className="text-3xl uppercase pb-2">
             Examples of Acceptable Behaviors
           </h4>
           <ul>
@@ -85,7 +85,7 @@ export default function CoC() {
         </div>
         {/* REFERRAL POLICY */}
         <div className="my-6">
-          <h4 className="text-3xl uppercase font-light pb-2">
+          <h4 className="text-3xl uppercase pb-2">
             Referral Policy
           </h4>
           <p>{CoC_Contents.REFERRAL_POLICY_TEXT}</p>
