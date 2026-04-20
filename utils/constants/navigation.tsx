@@ -8,6 +8,7 @@ export const INTERNAL_LINKS = {
   CODE_OF_CONDUCT: "/code-of-conduct",
   TERMS_CONDITIONS: "/terms-conditions",
   CALENDAR: "/calendar",
+  BRAND_GUIDELINES: "/brand-guidelines"
 } as const;
 
 export const EXTERNAL_LINKS = {
@@ -56,6 +57,7 @@ const navigation = {
   legal: [
     { name: "Terms & Conditions", href: INTERNAL_LINKS.TERMS_CONDITIONS },
     { name: "Code of Conduct", href: INTERNAL_LINKS.CODE_OF_CONDUCT },
+    { name: "Brand Guidelines", href: INTERNAL_LINKS.BRAND_GUIDELINES },
   ],
   social: [
     {
