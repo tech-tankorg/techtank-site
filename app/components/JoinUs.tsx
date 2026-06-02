@@ -28,7 +28,7 @@ export const JoinUs = () => {
           <div className={Styles.card}>
             <Link
               target="_blank"
-              href="https://join.slack.com/t/thetechtank/shared_invite/zt-3zhdtiavp-afxTnTcQdXEdfx~0mjXGtA"
+              href="/links/slack"
               className={Styles.link}
             >
               <Image
